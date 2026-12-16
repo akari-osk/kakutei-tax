@@ -2,5 +2,5 @@
 
 個人事業主の2026年分の確定申告のための、売上・経費・その他の支出・源泉徴収票の記録アプリです。
 
-- 公開ページ: https://akari-osk.github.io/kakutei-2026/
+- 公開ページ: https://akari-osk.github.io/kakutei-tax/
 - 入力したデータは各自の端末（ブラウザ）の中だけに保存されます。
